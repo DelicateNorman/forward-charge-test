@@ -1,0 +1,5 @@
+lambda 0.1 scaled square and interference 2148.88064540814201774635 -815.395625707406999100195
+lambda 0.01 scaled square and interference 2259.50360094464457988559 -1056.9808238278065817798
+lambda 1.0e-10 scaled square and interference 2277.7777775891111111703 -1083.33333307033333332799
+lambda 1.0e-18 scaled square and interference 2277.77777777777777589111 -1083.33333333333333070333
+spinors agree with exact traces; both scaled limits checked

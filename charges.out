@@ -1,0 +1,8 @@
+transpose solve and divided differences agree: 64 nonzero weights
+104 charge and copy monomials tested
+(3, 9, 4, 1) 1
+(3, 9, 4, 2) 0
+(3, 13, 0, 0) 0
+(5, 7, 4, 1) 0
+(4, 8, 4, 1) 0
+128 missing or sign-flipped weights rejected
